@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="flowgorithm_tabung"/>
+        <attribute name="authors" value="Admin"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-07-21 11:58:10 AM"/>
+        <attribute name="created" value="QWRtaW47REVTS1RPUC1PRUk2VERKOzIwMjUtMDctMjE7MTE6MTQ6MzAgQU07MjgzMQ=="/>
+        <attribute name="edited" value="QWRtaW47REVTS1RPUC1PRUk2VERKOzIwMjUtMDctMjE7MTE6NTg6MTAgQU07MTsyOTQ1"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="jari" type="Integer" array="False" size=""/>
+            <declare name="tinggi" type="Integer" array="False" size=""/>
+            <declare name="volume" type="Integer" array="False" size=""/>
+            <output expression="&quot;masukan jari&quot;" newline="True"/>
+            <input variable="jari"/>
+            <output expression="&quot;masukan tinggi&quot;" newline="True"/>
+            <input variable="tinggi"/>
+            <assign variable="volume" expression="3.141592653589*jari^2*tinggi"/>
+            <output expression="&quot;volume tabung adalah &quot; &amp; volume" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

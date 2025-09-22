@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="algoritma_genap ganjil"/>
+        <attribute name="authors" value="Admin"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-07-22 10:59:25 AM"/>
+        <attribute name="created" value="QWRtaW47REVTS1RPUC1PRUk2VERKOzIwMjUtMDctMjI7MTA6MTQ6MzAgQU07MjgzMQ=="/>
+        <attribute name="edited" value="QWRtaW47REVTS1RPUC1PRUk2VERKOzIwMjUtMDctMjI7MTA6NTk6MjUgQU07MTsyOTUy"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="nilai" type="Integer" array="False" size=""/>
+            <declare name="v" type="Integer" array="False" size=""/>
+            <output expression="&quot;masukan nilai&quot;" newline="True"/>
+            <input variable="nilai"/>
+            <assign variable="v" expression="nilai%2"/>
+            <if expression="v==0">
+                <then>
+                    <output expression="&quot;nilai tersebut genap&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;maka nilai tersebut ganjil&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

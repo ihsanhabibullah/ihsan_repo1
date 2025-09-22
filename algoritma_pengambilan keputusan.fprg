@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="algoritma_pengambilan keputusan"/>
+        <attribute name="authors" value="Admin"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-07-22 09:25:40 AM"/>
+        <attribute name="created" value="QWRtaW47REVTS1RPUC1PRUk2VERKOzIwMjUtMDctMjI7MDg6NTY6NDQgQU07Mjg0OQ=="/>
+        <attribute name="edited" value="QWRtaW47REVTS1RPUC1PRUk2VERKOzIwMjUtMDctMjI7MDk6MjU6NDAgQU07MTsyOTUw"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="bilangan1" type="Integer" array="False" size=""/>
+            <declare name="bilangan2" type="Integer" array="False" size=""/>
+            <output expression="&quot;masukan nilai&quot;" newline="True"/>
+            <input variable="bilangan1"/>
+            <output expression="&quot;masukan nilai&quot;" newline="True"/>
+            <input variable="bilangan2"/>
+            <if expression="bilangan1 &gt; bilangan2">
+                <then>
+                    <output expression="&quot;anda tidak lulus&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;anda lulus&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

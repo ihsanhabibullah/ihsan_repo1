@@ -1,0 +1,5 @@
+panjang = input("masukan panjang : ")
+lebar=input("masukan lebar : ")
+tinggi=input("masukan tinggi : ")
+hasil = int(panjang)*int(lebar)*int(tinggi)
+print ("hasil : ", panjang , "*" , lebar , "*", tinggi , "=",  hasil ,'cm^3' )

@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="perulangan"/>
+        <attribute name="authors" value="Admin"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-07-22 11:35:51 AM"/>
+        <attribute name="created" value="QWRtaW47REVTS1RPUC1PRUk2VERKOzIwMjUtMDctMjI7MTA6NTk6MzQgQU07Mjg0NA=="/>
+        <attribute name="edited" value="QWRtaW47REVTS1RPUC1PRUk2VERKOzIwMjUtMDctMjI7MTE6MzU6NTEgQU07MTsyOTQ2"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="i" type="Integer" array="False" size=""/>
+            <for variable="i" start="1" end="10" direction="inc" step="1">
+                <if expression="i%2==0">
+                    <then/>
+                    <else>
+                        <output expression="&quot;nilai &quot; &amp; i" newline="True"/>
+                    </else>
+                </if>
+            </for>
+        </body>
+    </function>
+</flowgorithm>

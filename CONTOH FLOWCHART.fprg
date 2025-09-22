@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="CONTOH FLOWCHART"/>
+        <attribute name="authors" value="Admin"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-07-21 11:14:25 AM"/>
+        <attribute name="created" value="QWRtaW47REVTS1RPUC1PRUk2VERKOzIwMjUtMDctMjE7MTA6NDA6NTYgQU07MjgzNw=="/>
+        <attribute name="edited" value="QWRtaW47REVTS1RPUC1PRUk2VERKOzIwMjUtMDctMjE7MTE6MTQ6MjUgQU07MTsyOTQz"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="panjang" type="Integer" array="False" size=""/>
+            <declare name="lebar" type="Integer" array="False" size=""/>
+            <declare name="luas" type="Integer" array="False" size=""/>
+            <output expression="&quot;masukan nilai panjang&quot;" newline="True"/>
+            <input variable="panjang"/>
+            <output expression="&quot;masukan nilai lebar&quot;" newline="True"/>
+            <input variable="lebar"/>
+            <assign variable="luas" expression="panjang*lebar"/>
+            <output expression="&quot;luas persegi panjang adalah &quot; &amp; luas" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
